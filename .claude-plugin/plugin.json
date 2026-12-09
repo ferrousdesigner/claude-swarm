@@ -1,0 +1,41 @@
+{
+  "name": "swarm",
+  "version": "0.1.0",
+  "description": "Run a task as N parallel worker agents (N sized to this machine) that share one compact brain of findings, with the fewest tokens: /swarm <task>",
+  "author": { "name": "ferrousdesigner" },
+  "keywords": ["agents", "parallel", "swarm", "shared-memory", "tokens"],
+  "types": "./types/index.d.ts",
+  "userConfig": {
+    "workerModel": {
+      "type": "string",
+      "title": "Worker model",
+      "description": "The model each worker runs on. haiku is the cheapest; inherit uses the session's model.",
+      "default": "haiku",
+      "options": ["haiku", "sonnet", "opus", "inherit"]
+    },
+    "maxAgents": {
+      "type": "number",
+      "title": "Max agents",
+      "description": "Hard ceiling on parallel workers. 0 sizes the swarm from CPU, free memory and load alone.",
+      "default": 0
+    },
+    "allowEdits": {
+      "type": "boolean",
+      "title": "Workers may edit files",
+      "description": "Give workers Edit and Write. Off, workers only read, search and run commands, and report what the main agent should change.",
+      "default": false
+    },
+    "maxFacts": {
+      "type": "number",
+      "title": "Brain size",
+      "description": "Most facts the shared brain keeps. Older, lower-confidence facts are dropped first.",
+      "default": 120
+    },
+    "autoPane": {
+      "type": "boolean",
+      "title": "Open the pane on a run",
+      "description": "Open the Swarm pane when a run starts.",
+      "default": true
+    }
+  }
+}

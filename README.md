@@ -1,0 +1,47 @@
+# swarm
+
+Run one task as many parallel Claude Code worker agents, sized to the machine you are on, sharing a single compact brain of findings, with the fewest tokens.
+
+## What it does
+
+- `/swarm <task>` measures the machine (CPU count, 1-minute load, free memory, the session's agent limit), plans the task into independent subtasks with one cheap structured model call, and runs them as a pool of up to N background workers.
+- N is dynamic: `min(idle cores × 1.5, free MB ÷ 350, CLAUDE_CODE_MAX_CONCURRENT_SUBAGENTS, your cap)`. A machine under load gets fewer workers. The result arrives as one merged report, handed to the main model as a single prompt.
+- Workers share a brain: short facts (`key`, one-line value, confidence 1–3). Each worker is handed a digest of the brain when it starts, so later workers already know what earlier ones found. Facts are deduped by key, higher confidence wins, the brain is pruned to a cap, kept with the conversation, and mirrored per folder so the next session starts with what this one learned.
+- Token-lean by design: workers run on haiku by default with a 150-word system prompt and no CLAUDE.md, low effort, capped turns, limited tools, and a 120-word final answer. The main model never reads raw worker reports; it reads one merged report. The brain digest and the report are size-capped.
+- The main model can call the swarm itself through the `mcp__swarm__run` tool, and read or write the brain through `mcp__swarm__brain_read` and `mcp__swarm__brain_write`.
+- A live pane shows slots, workers, token counts and the brain.
+
+## Commands
+
+| Command | Does |
+| --- | --- |
+| `/swarm <task>` | Plan, fan out, merge, hand the report to Claude |
+| `/swarm status` | The current or last run |
+| `/swarm brain` | The shared facts |
+| `/swarm forget` | Clear the brain for this folder |
+| `/swarm pane` | Open the live pane |
+
+## Options (`/config`)
+
+- **Worker model**: `haiku` (default), `sonnet`, `opus`, `inherit`
+- **Max agents**: hard ceiling; `0` sizes from the machine alone
+- **Workers may edit files**: off by default, workers only read, search and run commands
+- **Brain size**: most facts kept, default 120
+- **Open the pane on a run**: on by default
+
+## Install
+
+At the prompt of a terminal session:
+
+```
+/plugin install swarm --marketplace ferrousdesigner/claude-swarm
+```
+
+Answer `y` to add the marketplace, then pick a scope. From a shell: `claude plugin install swarm --marketplace ferrousdesigner/claude-swarm`. In the desktop app: click + next to the prompt box, Plugins, Add marketplace with `ferrousdesigner/claude-swarm`, then Add plugin.
+
+To run it from a folder while developing: `claude --plugin-dir /path/to/claude-swarm`.
+
+## Notes
+
+- Workers run in the background and cannot ask you permission questions, so they inherit the session's permission mode. In a mode that prompts, a worker's blocked tool call ends that worker with `BLOCKED`.
+- A reload of the mod during a run (editing its files) orphans the running workers' reports; they then reach the main conversation unmerged.

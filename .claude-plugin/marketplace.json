@@ -1,0 +1,14 @@
+{
+  "name": "swarm-mods",
+  "owner": {
+    "name": "ferrousdesigner"
+  },
+  "plugins": [
+    {
+      "name": "swarm",
+      "source": "./",
+      "description": "Parallel worker agents with one shared brain, sized to your machine, token-lean."
+    }
+  ],
+  "description": "Mods by ferrousdesigner: swarm, parallel worker agents with one shared brain."
+}
