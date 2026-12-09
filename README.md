@@ -13,6 +13,11 @@ Run one task as many parallel Claude Code worker agents, sized to the machine yo
 
 ## Measured
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/benchmark-dark.svg">
+  <img alt="Benchmark: one haiku agent took 15.9 s; a swarm of 4 haiku workers took 9.0 s (27 s if run serially). The swarm spent 84.7k tokens, 95% of them cache reads, with 4.4k output. Re-running one area with the brain's facts cut output tokens from about 1.1k to 728." src="assets/benchmark-light.svg" width="960">
+</picture>
+
 One task, run two ways on the same Mac (10 CPU, ~7.5 GB free, load ~2), same model (haiku), same instructions: survey a 77-file Next.js repo in four independent areas (routes, components, lib, an MCP package), listing files, main exports and TODOs.
 
 | Run | Wall time | Tokens | Tool calls | Accuracy |

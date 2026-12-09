@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="470" viewBox="0 0 960 470" role="img" aria-labelledby="title desc">
+<title id="title">swarm benchmark: one agent vs a 4-worker swarm</title>
+<desc id="desc">Wall time: one agent 15.9 s, swarm 9.0 s, same workers serially 27 s. Swarm tokens: 80.3k cache-read, 4.4k output, 26 fresh input. Brain reuse cut output tokens per area from about 1,100 to 728.</desc>
+<rect x="0.5" y="0.5" width="959.0" height="469.0" fill="#161b22" rx="10"/>
+<rect x="0.5" y="0.5" width="959" height="469" rx="10" fill="none" stroke="#30363d"/>
+<text x="32" y="40" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="600" fill="#e6edf3" text-anchor="start">One agent vs a swarm of 4 workers</text>
+<text x="32" y="60" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#8b949e" text-anchor="start">Same task, same model (haiku): survey a 77-file Next.js repo in four independent areas · 10-CPU Mac, ~7.5 GB free</text>
+<text x="32" y="100" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#e6edf3" text-anchor="start">Wall time, seconds</text>
+<line x1="262.0" y1="122.0" x2="262.0" y2="278.0" stroke="#2a3038" stroke-width="1"/>
+<text x="262.0" y="294" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#8b949e" text-anchor="middle">0</text>
+<line x1="328.7" y1="122.0" x2="328.7" y2="278.0" stroke="#2a3038" stroke-width="1"/>
+<text x="328.6666666666667" y="294" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#8b949e" text-anchor="middle">10</text>
+<line x1="395.3" y1="122.0" x2="395.3" y2="278.0" stroke="#2a3038" stroke-width="1"/>
+<text x="395.33333333333337" y="294" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#8b949e" text-anchor="middle">20</text>
+<line x1="462.0" y1="122.0" x2="462.0" y2="278.0" stroke="#2a3038" stroke-width="1"/>
+<text x="462.0" y="294" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#8b949e" text-anchor="middle">30</text>
+<text x="32" y="140" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#e6edf3" text-anchor="start">One agent,</text>
+<text x="32" y="155" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#8b949e" text-anchor="start">four parts in sequence</text>
+<path d="M262.0,130.0 h102.0 a4,4 0 0 1 4,4 v12.0 a4,4 0 0 1 -4,4 h-102.0 z" fill="#545d68"/>
+<text x="376.0" y="145" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600" fill="#e6edf3" text-anchor="start" paint-order="stroke" stroke="#161b22" stroke-width="4" stroke-linejoin="round">15.9 s</text>
+<text x="32" y="196" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#e6edf3" text-anchor="start">Swarm,</text>
+<text x="32" y="211" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#8b949e" text-anchor="start">four workers in parallel</text>
+<path d="M262.0,186.0 h56.0 a4,4 0 0 1 4,4 v12.0 a4,4 0 0 1 -4,4 h-56.0 z" fill="#338ced"/>
+<text x="330.0" y="201" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600" fill="#e6edf3" text-anchor="start" paint-order="stroke" stroke="#161b22" stroke-width="4" stroke-linejoin="round">9.0 s</text>
+<text x="32" y="252" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#e6edf3" text-anchor="start">Same four workers,</text>
+<text x="32" y="267" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#8b949e" text-anchor="start">run one after another</text>
+<path d="M262.0,242.0 h176.0 a4,4 0 0 1 4,4 v12.0 a4,4 0 0 1 -4,4 h-176.0 z" fill="#545d68"/>
+<text x="450.0" y="257" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600" fill="#e6edf3" text-anchor="start" paint-order="stroke" stroke="#161b22" stroke-width="4" stroke-linejoin="round">27 s</text>
+<line x1="262.0" y1="122.0" x2="262.0" y2="278.0" stroke="#8b949e" stroke-width="1"/>
+<text x="32" y="322" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#8b949e" text-anchor="start">1.8× faster than one agent · 3× faster than the same workers run serially</text>
+<text x="528" y="100" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#e6edf3" text-anchor="start">Tokens the swarm spent · 84.7k total</text>
+<rect x="528.0" y="122.0" width="377.1" height="28.0" fill="#338ced" rx="4"/>
+<rect x="907.1" y="122.0" width="18.8" height="28.0" fill="#e76624" rx="4"/>
+<text x="538" y="140" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#0d1117" text-anchor="start">95% cache-read</text>
+<rect x="528.0" y="163.0" width="10.0" height="10.0" fill="#338ced" rx="2"/>
+<text x="544" y="172" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#8b949e" text-anchor="start">Cache-read 80.3k</text>
+<rect x="681.2" y="163.0" width="10.0" height="10.0" fill="#e76624" rx="2"/>
+<text x="697.2" y="172" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#8b949e" text-anchor="start">Output 4.4k</text>
+<rect x="798.4" y="163.0" width="10.0" height="10.0" fill="#00a888" rx="2"/>
+<text x="814.4000000000001" y="172" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#8b949e" text-anchor="start">Fresh input 26</text>
+<text x="528" y="196" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#8b949e" text-anchor="start">Workers pay the prompt prefix once, as cache reads,</text>
+<text x="528" y="212" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#8b949e" text-anchor="start">billed at a fraction of fresh input. Output stayed at 4.4k.</text>
+<text x="528" y="300" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#e6edf3" text-anchor="start">Brain reuse: output tokens for one area</text>
+<text x="528" y="336" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#8b949e" text-anchor="start">First pass, average per worker</text>
+<path d="M728.0,322.0 h133.5 a4,4 0 0 1 4,4 v12.0 a4,4 0 0 1 -4,4 h-133.5 z" fill="#545d68"/>
+<text x="873.5" y="337" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600" fill="#e6edf3" text-anchor="start" paint-order="stroke" stroke="#161b22" stroke-width="4" stroke-linejoin="round">~1.1k</text>
+<text x="528" y="376" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#e6edf3" text-anchor="start">Second pass, with brain facts</text>
+<path d="M728.0,362.0 h87.0 a4,4 0 0 1 4,4 v12.0 a4,4 0 0 1 -4,4 h-87.0 z" fill="#338ced"/>
+<text x="827.0" y="377" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600" fill="#e6edf3" text-anchor="start" paint-order="stroke" stroke="#161b22" stroke-width="4" stroke-linejoin="round">728</text>
+<line x1="728.0" y1="316.0" x2="728.0" y2="390.0" stroke="#8b949e" stroke-width="1"/>
+<text x="528" y="416" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#8b949e" text-anchor="start">34% fewer output tokens, 5 s not 9 s, nothing new to find:</text>
+<text x="528" y="432" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#8b949e" text-anchor="start">the worker confirmed the stored fact and stopped.</text>
+<text x="32" y="452" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#8b949e" text-anchor="start">One run each · timings include API latency · the single agent reported one total (48.1k), so its split is not shown</text>
+</svg>
